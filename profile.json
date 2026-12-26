@@ -1,0 +1,19 @@
+﻿{
+  "anrede": "Herr",
+  "vorname": "Aashutosh",
+  "nachname": "Neupane",
+  "email": "aashutoshneupane12@gmail.com",
+  "telefon": "",
+  "anmerkungen": "",
+  "mobil": "+49 15908068385",
+  "geburtsdatum": "09.02.2003",
+  "nationalitaet": "Nepal",
+  "semester": "Wintersemester",
+  "jahr": "2027",
+  "anzahl_semester": "4",
+  "max_miete": "359",
+  "hochschule": "Technische Universität Dortmund",
+  "rollstuhl": false,
+  "accept_terms": true,
+  "rent_limit": 360
+}
